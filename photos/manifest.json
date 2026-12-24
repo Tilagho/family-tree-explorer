@@ -1,0 +1,67 @@
+{
+  "photos": [
+    {
+      "personId": "meliton-rodriguez",
+      "file": "meliton-rodriguez-roldan.jpg",
+      "kind": "portrait",
+      "caption": "1894 portrait of Melitón Rodríguez Roldán",
+      "attribution": "Biblioteca Pública Piloto, Retratos Revelados",
+      "url": "https://retratosrevelados.bibliotecapiloto.gov.co/historia-familia-rodriguez/"
+    },
+    {
+      "personId": "mercedes-marquez",
+      "file": "mercedes-marquez-cano.jpg",
+      "kind": "portrait",
+      "caption": "1892 portrait of María Mercedes Luisa Márquez Cano",
+      "attribution": "Biblioteca Pública Piloto, Retratos Revelados",
+      "url": "https://retratosrevelados.bibliotecapiloto.gov.co/historia-familia-rodriguez/"
+    },
+    {
+      "personId": "horacio",
+      "file": "horacio-marino-rodriguez-marquez.jpg",
+      "kind": "portrait",
+      "caption": "1894 portrait of Horacio Marino Rodríguez Márquez",
+      "attribution": "Biblioteca Pública Piloto, Retratos Revelados",
+      "url": "https://retratosrevelados.bibliotecapiloto.gov.co/historia-familia-rodriguez/"
+    },
+    {
+      "personId": "merlin",
+      "file": "francis-merlin-schmitter-headstone.jpg",
+      "kind": "headstone",
+      "caption": "Oakwood Memorial Park marker for Francis Merlin Schmitter, 1942–1969",
+      "attribution": "Find a Grave memorial 86249640, photo by bookworm98",
+      "url": "https://www.findagrave.com/memorial/86249640"
+    },
+    {
+      "personId": "myron",
+      "file": "myron-barton-schmitter-headstone.jpg",
+      "kind": "headstone",
+      "caption": "Oakwood Memorial Park marker for Myron Barton Schmitter, 1944–1969",
+      "attribution": "Find a Grave memorial 86249736, photo by bookworm98",
+      "url": "https://www.findagrave.com/memorial/86249736"
+    },
+    {
+      "personId": "byron",
+      "file": "byron-bart-hayworth-portrait.jpg",
+      "kind": "portrait",
+      "caption": "Portrait of Byron Bart “Bart” Hayworth from his Find a Grave memorial.",
+      "attribution": "Find a Grave memorial 21663060, photo added by Jane Marie Morrison",
+      "url": "https://www.findagrave.com/memorial/21663060/byron-bart-hayworth"
+    },
+    {
+      "personId": "donald-hayworth",
+      "file": "donald-carlos-hayworth-niche.jpg",
+      "kind": "niche",
+      "caption": "Belmont Memorial Park niche plaque for Donald Carlos Hayworth, 1908–1986",
+      "attribution": "Find a Grave memorial 134523764",
+      "url": "https://www.findagrave.com/memorial/134523764/donald-carlos-hayworth"
+    }
+  ],
+  "missing": [
+    {
+      "personId": "byron",
+      "file": "byron-bart-hayworth-headstone.jpg",
+      "reason": "No public Forest Lawn headstone photograph was found. Find a Grave lists photo requests as not allowed for this cemetery, and the memorial currently shows a portrait only."
+    }
+  ]
+}
